@@ -12,15 +12,15 @@ NeedARide uses Spring MVC Framework. The application logic is exposed as a RESTf
  Application uses MongoDB as database, geospatial indexing in Mongo database makes querying faster , making the application more efficient and  highly scalable. Spring Data with MongoDB repository is used for database access.
 The portal may be extended in future with a iPhone application client.
 
-Part 1
-UI - AngularJS, Twitter Bootstrap, HTML5
-Business - Spring MVC Restful API,
-Database - MongoDB, Spring Mongo Repository
-
-Part2
+Part 1<br>
+UI - AngularJS, Twitter Bootstrap, HTML5<br>
+Business - Spring MVC Restful API<br>
+Database - MongoDB, Spring Mongo Repository<br>
+<br><br>
+Part2<br>
 Android  with Google Location API.
 Rest API Consumed
-
+<br><br>
 
 <h2>Application Features </h2>
  Search and register for available rides to your destination . 
