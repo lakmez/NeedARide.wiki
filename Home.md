@@ -5,12 +5,21 @@ Welcome to the NeedARide wiki!
 
 
 <h2>Technical Details</h2>
-NeedARide uses Spring Framework. The application logic is exposed as a REST API, and has angularjs web client and an android client. The users can access the application two ways
+NeedARide uses Spring MVC Framework. The application logic is exposed as a RESTful API, and has angularjs web client and an android client. The users can access the application two ways
  Through a native android application client, which enables the users to     
    access the portal on the go.
  Through a web browser, which talks to an AngularJS web client.
  Application uses MongoDB as database, geospatial indexing in Mongo database makes querying faster , making the application more efficient and  highly scalable. Spring Data with MongoDB repository is used for database access.
 The portal may be extended in future with a iPhone application client.
+
+Part 1
+UI - AngularJS, Twitter Bootstrap, HTML5
+Business - Spring MVC Restful API,
+Database - MongoDB, Spring Mongo Repository
+
+Part2
+Android  with Google Location API.
+Rest API Consumed
 
 
 <h2>Application Features </h2>
